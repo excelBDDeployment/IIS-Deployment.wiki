@@ -87,4 +87,4 @@ Now Save and exit
 
 * `docker build -t {Dockerhub Username}/sc-api:v0.0.1 --file .\Api\Dockerfile .`
 
-[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Configure-Project-WEB)
+[Next](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Configure-Project-WEB)
