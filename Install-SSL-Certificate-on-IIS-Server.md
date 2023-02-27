@@ -1,11 +1,10 @@
-# Install SSL Certificate on IIS Server
 
-If you don't know about `SSL` you can simply study on it over [here](https://www.namecheap.com/support/knowledgebase/article.aspx/786/33/what-is-an-ssl-certificate-and-what-is-it-used-for/?gclid=Cj0KCQjw0JiXBhCFARIsAOSAKqCHNw2K_syXK16UL5_Kkw72gfgVPuYEGXZXr9DRScNbId8e3BSYjkgaAowgEALw_wcB) I thing now you have some idea about `SSL` Now we are good to go. 
+If you don't know about `SSL` you can study [here](https://www.namecheap.com/support/knowledgebase/article.aspx/786/33/what-is-an-ssl-certificate-and-what-is-it-used-for/?gclid=Cj0KCQjw0JiXBhCFARIsAOSAKqCHNw2K_syXK16UL5_Kkw72gfgVPuYEGXZXr9DRScNbId8e3BSYjkgaAowgEALw_wcB) 
 
 **Let's get Started**
 
 * Open `Certify the web` Application which we have already Installed on our server. 
-* Click `New Certificate` ->  `Select Site` -> `Request Certificate` that will be create new SSL Certificate for your `domain` with `90 Days` Validation. 
+* Click `New Certificate` ->  `Select Site` -> `Request Certificate` this will create new SSL Certificate for your `domain` with `90 Days` Validation. 
 
 ![image](https://user-images.githubusercontent.com/106147860/221407836-464bcc41-64f7-43a0-9d93-dab5c59f466a.png)
 
