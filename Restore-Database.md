@@ -1,6 +1,6 @@
 # Restore Database
 
-* Download Database from [Here](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/raw/main/SC%2B.sql)
+* Download Database from [Here](https://github.com/excelBDDeployment/IIS-Deployment/blob/main/SC%2B.sql)
 * Login to your portainer
 * Click Primary
 
