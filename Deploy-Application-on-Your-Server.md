@@ -1,10 +1,9 @@
-# Deploy Application on Your Server
 
-**Now Login to Server with your following Credential `{userName & password}` which you have already provided. You can simply login with your default Application `Remote Connection` for `Windows` and `Remmina` for `Linux`**
+**Now Login to Server with your Credentials `{userName & password}` which you have already provided. You can simply login with your default Application `Remote Connection` for `Windows` and `Remmina` for `Linux`**
 
-# Let's get start 
+# Let's get started
 
-* Brows your directory -> `C: -> inetpub -> wwwroot` Create a `Folder` with name `ETL-SmartCare.Api`
+* Browse your directory -> `C: -> inetpub -> wwwroot` Create a `Folder` with name `ETL-SmartCare.Api`
 * Create `3` More `Folder` inside the directory `ETL-SmartCare.Api` with `admin` , `api` and `web` this name
 * `Copy` All Release files one by one which we have already publish in our projects path `bin\Release\net6.0\publish` and `Past` over the directory which we just now created  
 
@@ -14,7 +13,7 @@
 
 **Configure ADMIN Apps**
 
-* Open your `appsettings.json` file from `ETL-SmartCare.Api` Apps & update database connection with your credential which you have already completed on `Configure Database` this part.
+* Open your `appsettings.json` file from `ETL-SmartCare.Api` Apps & update database connection with your credentials which you have already completed on `Configure Database` this part.
 
 ![image](https://user-images.githubusercontent.com/106147860/221407175-e85c7f36-10a5-403f-acb9-9e2b94cc0688.png)
   
@@ -51,6 +50,6 @@
 
 ![image](https://user-images.githubusercontent.com/106147860/221407538-2c64f554-f53e-45a4-ac48-f604dab12596.png)
 
-# Handel Error
+# Handle Error
 
-If you got any kind of error that related on Deployment you can simply study on [this](https://www.c-sharpcorner.com/article/deploy-asp-net-core-to-iis-by-visual-studio/) article & try to figure it out.
+If you get any kind of error which is related to Deployment, you can study [this](https://www.c-sharpcorner.com/article/deploy-asp-net-core-to-iis-by-visual-studio/) article & try to figure out.
