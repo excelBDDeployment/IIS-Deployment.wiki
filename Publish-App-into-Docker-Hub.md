@@ -1,6 +1,6 @@
 **To publish our application image into docker hub we need to [create and account](https://hub.docker.com/) in Docker Hub**
 
-* **Now Create two repository for our `TUSO-API` & `TUSO-WEB` docker image which we build previously** 
+* **Now Create two repository for our `SC-API` & `SC-WEB` docker image which we build previously** 
 
 ![image](https://user-images.githubusercontent.com/92359442/159673085-93f95ce7-e92e-4a18-9d78-0bc303a1b36a.png)
 
