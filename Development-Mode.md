@@ -13,5 +13,5 @@ Swapping to Development environment will display more detailed information about
 * Check Your Database Connection String
 * Update Your Database with your Credential
 * Restart Your Application Again 
-* Now Issue will be solved 
+* Now Issue will be resolved 
 
