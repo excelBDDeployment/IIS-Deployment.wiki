@@ -1,6 +1,5 @@
-# Configure Error 
 
-If you got any kind of error that related to Configuration or Error Code `405` then you have to understand that the error is related to `Configure` Error. 
+If you get any kind of error that is related to Configuration or Error Code `405` then you have to understand that the error is related to `Configure` Error. 
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -22,4 +21,4 @@ If you got any kind of error that related to Configuration or Error Code `405` t
 ```
 
 
-* Restart your Application then your problem will be solved
+* Restart your Application then your problem shall be resolved
