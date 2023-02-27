@@ -13,4 +13,4 @@
 * `API` `scapi.example.com`
 * `deploy the stack`
 
-[Next](https://github.com/excel-azmin/Smart-Care-Plus-Ubuntu-Deployment/wiki/Restore-Database)
+[Next](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Restore-Database)
