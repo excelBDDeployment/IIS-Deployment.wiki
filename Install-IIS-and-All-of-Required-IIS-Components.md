@@ -1,6 +1,6 @@
 # Install IIS and All of Required IIS Components
 
-We are going to deploy our application on IIS Server Right! did you know what is IIS??  or IIS Server? Don't worry! you just go with continue reading.. you will be know all of necessary thing what you have to know deploy the Applications properly.  
+We are going to deploy our application on IIS Server. Did you know what is IIS?? Or IIS Server? Don't worry! Just continue reading and you will be have basic idea on the necessary things needed to deploy the Applications properly.  
 
 # What is IIS?
 
@@ -35,13 +35,13 @@ Assuming the default configuration and TLS is configured for your web applicatio
 
 ![Screenshot from 2022-07-24 13-23-10](https://user-images.githubusercontent.com/92359442/182014465-b5be5a20-377d-4f5c-80c3-00dd0ca2c12a.png)
 
-* **Now You will get something like that** 
+* **Now You will get something like this** 
 
 ![Screenshot from 2022-07-31 13-15-48](https://user-images.githubusercontent.com/92359442/182014677-8f914e6c-746d-432d-813f-1939ccfc5e9a.png)
 
-* **Continue with `next` and `next` we will add Server Role**
+* **Continue with `next` and we will add Server Role**
 
-* **`Server Role` -> Select `Web Server (IIS)` Select this and go with `next`**
+* **`Server Role` -> Select `Web Server (IIS)` Select this and click `next`**
 
 ![Screenshot from 2022-07-31 13-14-04](https://user-images.githubusercontent.com/92359442/182014830-7dfff657-94b0-47bc-a13d-0ece1f486500.png)
 
@@ -52,6 +52,6 @@ Assuming the default configuration and TLS is configured for your web applicatio
 * **Then Continue with `next` and wait until all of necessary tools & features installed successfully.**
 
 
-# Handel Error 
+## Handle Error 
 
-If you got any kind of error that related on IIS Server Configuration you can simply study on [this](https://enterprise.arcgis.com/en/web-adaptor/latest/install/iis/enable-iis-10-components-server.htm) article & try to figure it out. 
+If you get any kind of error which is related to IIS Server Configuration you can study [this](https://enterprise.arcgis.com/en/web-adaptor/latest/install/iis/enable-iis-10-components-server.htm) article & try to figure out 
