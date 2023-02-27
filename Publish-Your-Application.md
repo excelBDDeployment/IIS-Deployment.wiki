@@ -1,8 +1,7 @@
-# Publish Your Application
 
 There are `Six` type of publications available on `Visual Studio`. We will go with `Folder` base publications then we will update published folder on our Server. 
 
-**To Published the Application Open your `Project` with `Visual Studio.` And follow all of step carefully `Note :` { If you missed anything you will be unable to deploy the application or you will got an Error!}** 
+**To Publish the Application: Open your `Project` with `Visual Studio.` And follow all the steps carefully `Note :` { If you missed anything you will be unable to deploy the application or you may get Error!}** 
 
 # Release Application for Production
 
@@ -37,4 +36,4 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 
 # Handle Error
 
-If you get any kind of error which is related to Application `Publish` you can study on [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure out.
+If you get any kind of error which is related to Application `Publish` you can study [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure out.
