@@ -26,13 +26,13 @@ Make sure to follow every steps one by one otherwise you may encounter error. Th
 * [Browse Your Application](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Browse-Your-Application)
 
 
-# Troubleshooting
+## Troubleshooting
 
 * [Development Mode Error](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Development-Mode)
 * [Site Not Found Error](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Site-Not-Found)
 * [Web Config Error/Edit Issue](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Configure-Error)
 
-# Site Name Update
+## Site Name Update
 
 * Update Your Existing Domain, Follow the instruction from [here](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Add-A-record)
 * Install SSL Certificate for New Domain, Follow the instruction from [here](https://github.com/excelBDDeployment/IIS-Deployment/wiki/Install-SSL-Certificate-on-IIS-Server)
