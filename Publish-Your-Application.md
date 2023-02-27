@@ -13,7 +13,7 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 > * If you're unable to deploy directly to the IIS site folder on the IIS server, publish to a folder on removable media and physically move the published app to the IIS site folder on the server, which is the site's `Physical path` in IIS Manager. Move the contents of the `bin/Release/{TARGET FRAMEWORK}/publish` folder to the IIS site folder on the server, which is the site's Physical path in IIS Manager.
 * Select the `Publish` button.
 
-# Follow This Screen Shots One By One 
+# Follow this Screenshots One By One 
 
 * Step One
 
@@ -35,6 +35,6 @@ There are `Six` type of publications available on `Visual Studio`. We will go wi
 
 ![image](https://user-images.githubusercontent.com/106147860/221408122-d90f0de9-dbab-424d-84d1-363342ecdc82.png)
 
-# Handel Error
+# Handle Error
 
-If you got any kind of error that related to Application `Publish` you can simply study on [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure it out.
+If you get any kind of error which is related to Application `Publish` you can study on [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/publish-to-iis?view=aspnetcore-6.0&tabs=visual-studio) article & try to figure out.
