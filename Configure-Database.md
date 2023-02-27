@@ -49,9 +49,9 @@
 
 **Our Database Configuration Part is Completed** 
 
-# Handel Error
+# Handle Error
 
-If you got any kind of error that related on `SSMS` Configuration you can simply study on [this](https://www.dundas.com/support/learning/documentation/installation/how-to-enable-sql-server-authentication) article & try to figure it out.
+If you get any kind of error which is related to `SSMS` Configuration you can study [this](https://www.dundas.com/support/learning/documentation/installation/how-to-enable-sql-server-authentication) article & try to figure out.
 
 
 
